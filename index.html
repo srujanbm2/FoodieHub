@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <title>FoodieHub | Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h2 class="logo">🍔 FoodieHub</h2>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="restaurant.html">Restaurants</a></li>
+        <li><a href="cart.html">🛒 Cart</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Delicious food, delivered to your door</h1>
+      <p>Order from your favorite local restaurants with FoodieHub!</p>
+      <input type="text" id="search" placeholder="🔍 Search restaurants or dishes...">
+    </div>
+  </section>
+
+  <section class="restaurants">
+    <h2>Popular Restaurants</h2>
+    <div class="restaurant-grid">
+      <div class="card">
+        <img src="images/restaurant1.jpg" alt="Spice Villa">
+        <div class="card-content">
+          <h3>Spice Villa</h3>
+          <p>Indian Cuisine | ⭐ 4.5</p>
+          <a href="restaurant.html" onclick="saveRestaurant('Spice Villa')" class="btn">View Menu</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/restaurant2.jpg" alt="Pasta Paradise">
+        <div class="card-content">
+          <h3>Pasta Paradise</h3>
+          <p>Italian Cuisine | ⭐ 4.2</p>
+          <a href="restaurant.html" onclick="saveRestaurant('Pasta Paradise')" class="btn">View Menu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 FoodieHub. Made with ❤️ for food lovers.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+

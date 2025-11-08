@@ -1,0 +1,140 @@
+.menu-item img {
+  height: 160px;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.menu-item:hover img {
+  transform: scale(1.05);
+}
+
+.menu-item h4 {
+  font-weight: 600;
+  color: #333;
+}
+
+.menu-item p {
+  color: #666;
+  margin: 5px 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fefffc;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: orange;
+  color: white;
+  padding: 10px 20px;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.active {
+  text-decoration: underline;
+}
+
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+  background: #fff5e6;
+}
+
+.hero input {
+  width: 250px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.restaurants {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  width: 220px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+  background: white;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.menu {
+  text-align: center;
+  padding: 20px;
+}
+
+.menu-items {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 10px;
+}
+
+.menu-item {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  width: 180px;
+  background: white;
+}
+
+.menu-item img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.menu-item button {
+  margin-top: 10px;
+  padding: 5px 10px;
+  background: orange;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cart-section {
+  text-align: center;
+  padding: 20px;
+}
+
+#cart-items {
+  margin: 20px auto;
+  width: 80%;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+}
+
